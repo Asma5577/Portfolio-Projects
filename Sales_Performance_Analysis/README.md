@@ -36,6 +36,8 @@ _ Repeat Purchase Rate
 
 ## Dashboard
 
+<p align="center"><img width="700" src="Screenshot 2026-12-10 130448.png" alt="description" /></p>
+
 ![alt text](<Screenshot 2026-12-10 130448.png>)
 ![alt text](<Screenshot 2026-12-10 130527.png>)
 ![alt text](<Screenshot 2026-12-10 130555.png>)
