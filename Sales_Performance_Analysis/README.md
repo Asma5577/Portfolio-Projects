@@ -33,3 +33,11 @@ _ Repeat Purchase Rate
 - During the whole year, the minimum orders have been placed in May, August, and September, and on Thursdays and Saturdays, making the least revenue.
 - All the advertising sources are performing almost equally. If the company wants to invest more in advertising or campaigning, it can pay similar attention to every platform.
 - From the visual diagram, the company can pick a number of customers who spend the least on purchases and offer special prices, coupons, free shipping, and so on to encourage buying more stuff.
+
+## Dashboard
+
+![alt text](<Screenshot 2026-12-10 130448.png>)
+![alt text](<Screenshot 2026-12-10 130527.png>)
+![alt text](<Screenshot 2026-12-10 130555.png>)
+
+![alt text](image.png)
